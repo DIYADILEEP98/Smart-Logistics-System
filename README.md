@@ -4,14 +4,13 @@
 
 <img align="right" width="232" src="media/sorting.gif" alt="A Dobot holds a yellow SHJ block at the camera, then places it on the moving conveyor.">
 
-How does a robot decide where a parcel should go? Our team built a miniature sorting station that reads two clues from each block. Its **colour** controls how the station handles it. Its **destination label** determines which way the belt runs.
+How does a robot decide where a parcel should go? We built a miniature sorting station that reads two clues from each block. Its **colour** controls how the station handles it. Its **destination label** determines which way the belt runs.
 
-### My contribution · [Diya Dileep](https://github.com/DIYADILEEP98)
+### How we built the sorting station
 
-I worked on the **Dobot Magician controller**. I connected the arm’s pickup and inspection sequence to colour detection and text recognition, then used those results to control the drop location and conveyor.
+We programmed the **Dobot Magician** to pick up each block and hold it in front of a webcam. We used **OpenCV** to detect the colour and **EasyOCR** to read the destination. Together, those readings tell the controller where to place the block and how to run the conveyor.
 
-- [Arm control and camera positioning](https://github.com/Abyaz34/Smart-Logistics-System/commit/b126b81c1dc60332bd27c1639fa600db9e8adeb9)
-- [OpenCV, EasyOCR and conveyor routing](https://github.com/Abyaz34/Smart-Logistics-System/commit/ad1f2d1b79b4c8bdb7a573598cf6173d373540f2)
+We also built a **Streamlit dashboard** to track sorting activity during our lab runs.
 
 <br clear="right">
 
@@ -29,7 +28,7 @@ In the demo, the arm presents a yellow block marked **SHJ** to the webcam. The c
 
 The clip combines two excerpts from the lab demonstration. It shows one sorting cycle. Measuring recognition accuracy would require repeated trials across colours, labels and lighting conditions.
 
-## Explore the team’s implementation
+## Explore our implementation
 
 | Subsystem | What to look for |
 |---|---|
@@ -44,4 +43,4 @@ Start by reading the controller. It issues movement commands when run. Verify th
 
 ## Credits
 
-This portfolio fork documents my contribution to the [original group project](https://github.com/Abyaz34/Smart-Logistics-System). The complete system reflects work by [Abyaz34](https://github.com/Abyaz34), [leomint28](https://github.com/leomint28), [hybachi](https://github.com/hybachi), [DIYADILEEP98](https://github.com/DIYADILEEP98) and the [project contributors](https://github.com/Abyaz34/Smart-Logistics-System/graphs/contributors). The original commit history records individual changes.
+We developed this system together for ECTE471. Our team includes [Abyaz34](https://github.com/Abyaz34), [leomint28](https://github.com/leomint28), [hybachi](https://github.com/hybachi), [DIYADILEEP98](https://github.com/DIYADILEEP98) and the [project contributors](https://github.com/Abyaz34/Smart-Logistics-System/graphs/contributors).
